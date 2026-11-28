@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5c400">
+  <meta name="description" content="UltraTough - Precast concrete products and construction solutions">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <title>UltraTough | Strong by Design</title>
+  <style>
+    :root{--yellow:#f5c400;--black:#151515;--ink:#242424;--muted:#666;--paper:#f7f7f4;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
+    header{background:var(--black);color:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #0002}
+    .nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:12px}
+    .brand{display:flex;align-items:center;text-decoration:none;min-width:0}.brand-logo{display:block;width:190px;max-height:76px;object-fit:contain;background:#fff;border-radius:12px}.hero-logo{display:block;width:min(330px,85%);height:auto;margin:0 0 24px;border-radius:14px}
+    .mark{background:var(--yellow);color:#111;padding:7px 9px;border-radius:7px;font-weight:1000}
+    .navright{display:flex;gap:8px;align-items:center}.lang,.menu{border:1px solid #777;background:#222;color:white;border-radius:8px;padding:9px 11px;font-weight:700}
+    nav{max-width:1100px;margin:auto;padding:0 18px 12px;display:flex;gap:18px;overflow:auto}
+    nav a{color:#eee;text-decoration:none;white-space:nowrap;font-size:.9rem}
+    .hero{background:linear-gradient(120deg,#111 0%,#28251a 55%,#4a3c00 100%);color:white;padding:62px 18px}
+    .wrap{max-width:1100px;margin:auto}.hero h1{font-size:clamp(2.2rem,6vw,4.3rem);line-height:1.02;margin:0 0 14px;max-width:700px}
+    .hero h1 span{color:var(--yellow)}.hero p{font-size:1.08rem;line-height:1.6;color:#eee;max-width:650px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .btn{display:inline-block;padding:12px 17px;border-radius:9px;text-decoration:none;font-weight:800;border:0;cursor:pointer}
+    .primary{background:var(--yellow);color:#111}.outline{border:1px solid #aaa;color:white;background:transparent}
+    section{padding:44px 18px}.section-head{margin-bottom:22px}.eyebrow{color:#977900;font-weight:900;text-transform:uppercase;font-size:.78rem;letter-spacing:1.2px}
+    h2{font-size:clamp(1.6rem,4vw,2.25rem);margin:7px 0 8px;color:#171717}.lead{color:var(--muted);line-height:1.6;max-width:760px;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+    .card{background:white;border:1px solid #e8e5dc;border-radius:14px;overflow:hidden;box-shadow:0 5px 18px #00000008}
+    .product-art{height:140px;background:linear-gradient(135deg,#f8eaa8,#d9d1b4);display:grid;place-items:center;color:#222;font-size:2.7rem;font-weight:900}.product-photo{width:100%;height:170px;object-fit:cover;display:block}
+    .cardbody{padding:16px}.card h3{margin:0 0 7px;font-size:1.08rem}.card p{margin:0 0 14px;color:var(--muted);font-size:.92rem;line-height:1.5}
+    .smallbtn{background:#171717;color:white;padding:9px 12px;border-radius:7px;text-decoration:none;font-size:.85rem;font-weight:800;display:inline-block}
+    .two{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+    .feature{background:#171717;color:white;border-radius:18px;padding:25px}.feature h3{color:var(--yellow);margin-top:0}.feature li{margin:10px 0;color:#eee;line-height:1.4}
+    .offer{background:var(--yellow);border-radius:18px;padding:25px;color:#111}.offer h3{font-size:1.55rem;margin:5px 0}.offer p{line-height:1.5}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:white;padding:18px;border-radius:12px;border:1px solid #e8e5dc}.step b{display:block;margin-bottom:7px}
+    .contact{background:#171717;color:white}.contact h2{color:white}.contact .lead{color:#ddd}.contactgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+    .contactbox{border:1px solid #555;border-radius:12px;padding:17px}.contactbox b{color:var(--yellow);display:block;margin-bottom:8px}
+    footer{background:#0d0d0d;color:#bbb;padding:20px 18px;text-align:center;font-size:.85rem}
+    .note{font-size:.82rem;color:#777;margin-top:12px}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.contactgrid{grid-template-columns:1fr}}
+    @media(max-width:420px){.grid{grid-template-columns:1fr}.hero{padding:48px 18px}.brand-logo{width:145px;max-height:62px}.hero-logo{width:min(280px,90%)}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="#home" aria-label="UltraTough Home"><img src="assets/ultratough-logo.svg" alt="UltraTough - Precast Boundary Wall" class="brand-logo"></a>
+    <div class="navright"><button class="lang" id="langBtn" aria-label="Change language">English</button></div>
+  </div>
+  <nav>
+    <a href="#home" data-hi="होम" data-en="Home">होम</a><a href="#about" data-hi="हमारे बारे में" data-en="About">हमारे बारे में</a>
+    <a href="#products" data-hi="उत्पाद" data-en="Products">उत्पाद</a><a href="#dealer" data-hi="डीलरशिप" data-en="Dealership">डीलरशिप</a>
+    <a href="#offers" data-hi="ऑफर" data-en="Offers">ऑफर</a><a href="#contact" data-hi="संपर्क" data-en="Contact">संपर्क</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow" style="color:#f5c400" data-hi="मजबूती • गुणवत्ता • भरोसा" data-en="Strength • Quality • Trust">मजबूती • गुणवत्ता • भरोसा</div>
+      <h1 data-hi="निर्माण में मजबूती का नाम <span>UltraTough</span>" data-en="The name of strength in construction <span>UltraTough</span>">निर्माण में मजबूती का नाम <span>UltraTough</span></h1>
+      <p data-hi="प्रीकास्ट कंक्रीट उत्पादों और निर्माण समाधानों की जानकारी एक ही जगह। हमारे उत्पाद देखें और WhatsApp पर पूछताछ या ऑर्डर करें।" data-en="Explore precast concrete products and construction solutions in one place. Browse our products and enquire or order on WhatsApp.">प्रीकास्ट कंक्रीट उत्पादों और निर्माण समाधानों की जानकारी एक ही जगह। हमारे उत्पाद देखें और WhatsApp पर पूछताछ या ऑर्डर करें।</p>
+      <div class="actions"><a class="btn primary" href="#products" data-hi="उत्पाद देखें" data-en="Explore Products">उत्पाद देखें</a><a class="btn outline" href="#dealer" data-hi="डीलरशिप के लिए आवेदन" data-en="Apply for Dealership">डीलरशिप के लिए आवेदन</a></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap two">
+      <div><div class="eyebrow" data-hi="हमारे बारे में" data-en="About UltraTough">हमारे बारे में</div>
+        <h2 data-hi="मजबूत निर्माण के लिए भरोसेमंद समाधान" data-en="Reliable solutions for stronger construction">मजबूत निर्माण के लिए भरोसेमंद समाधान</h2>
+        <p class="lead" data-hi="UltraTough प्रीकास्ट कंक्रीट और निर्माण उत्पादों की जानकारी, उत्पाद विशेषताएँ और ग्राहक सहायता उपलब्ध कराने के लिए समर्पित ब्रांड है। यहाँ आप हमारे उत्पादों, निर्माण प्रक्रिया और उपलब्ध सेवाओं के बारे में जान सकते हैं।" data-en="UltraTough is a brand focused on precast concrete and construction products. Learn about our products, product features, manufacturing process and customer support here.">UltraTough प्रीकास्ट कंक्रीट और निर्माण उत्पादों की जानकारी, उत्पाद विशेषताएँ और ग्राहक सहायता उपलब्ध कराने के लिए समर्पित ब्रांड है। यहाँ आप हमारे उत्पादों, निर्माण प्रक्रिया और उपलब्ध सेवाओं के बारे में जान सकते हैं।</p>
+      </div>
+      <div class="feature"><h3 data-hi="UltraTough क्यों?" data-en="Why UltraTough?">UltraTough क्यों?</h3><ul>
+        <li data-hi="प्रीकास्ट उत्पादों की विस्तृत रेंज" data-en="A range of precast products">प्रीकास्ट उत्पादों की विस्तृत रेंज</li>
+        <li data-hi="उत्पाद की जानकारी और उपयोग संबंधी मार्गदर्शन" data-en="Product information and usage guidance">उत्पाद की जानकारी और उपयोग संबंधी मार्गदर्शन</li>
+        <li data-hi="डीलरशिप और व्यावसायिक पूछताछ की सुविधा" data-en="Dealership and business enquiries">डीलरशिप और व्यावसायिक पूछताछ की सुविधा</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow" data-hi="हमारे उत्पाद" data-en="Our Products">हमारे उत्पाद</div><h2 data-hi="उत्पाद कैटलॉग" data-en="Product Catalogue">उत्पाद कैटलॉग</h2><p class="lead" data-hi="किसी उत्पाद की कीमत, उपलब्धता या तकनीकी जानकारी के लिए WhatsApp पर पूछें।" data-en="Contact us on WhatsApp for pricing, availability or technical details.">किसी उत्पाद की कीमत, उपलब्धता या तकनीकी जानकारी के लिए WhatsApp पर पूछें।</p></div>
+      <div class="grid">
+        <article class="card"><img class="product-photo" src="assets/brand-banner.jpg" alt="UltraTough precast boundary wall"><div class="cardbody"><h3 data-hi="प्रीकास्ट बाउंड्री वॉल" data-en="Precast Boundary Wall">प्रीकास्ट बाउंड्री वॉल</h3><p data-hi="मजबूत और टिकाऊ प्रीकास्ट बाउंड्री वॉल। घर, खेत और प्लॉट की सुरक्षा के लिए।" data-en="Strong and durable precast boundary wall for homes, farms and plots.">मजबूत और टिकाऊ प्रीकास्ट बाउंड्री वॉल। घर, खेत और प्लॉट की सुरक्षा के लिए।</p><a class="smallbtn order" data-product="Precast Boundary Wall" href="#">WhatsApp पूछताछ</a></div></article>
+        <article class="card"><img class="product-photo" src="assets/precast-bench.jpg" alt="Precast concrete bench"><div class="cardbody"><h3 data-hi="प्रीकास्ट बेंच" data-en="Precast Bench">प्रीकास्ट बेंच</h3><p data-hi="गार्डन, पार्क और सार्वजनिक स्थानों के लिए बेंच।" data-en="Benches for gardens, parks and public spaces.">गार्डन, पार्क और सार्वजनिक स्थानों के लिए बेंच।</p><a class="smallbtn order" data-product="Precast Bench" href="#">WhatsApp पूछताछ</a></div></article>
+        <article class="card"><img class="product-photo" src="assets/chain-link-fencing.jpg" alt="Chain link fencing with concrete posts"><div class="cardbody"><h3 data-hi="चेन लिंक फेंसिंग पोल" data-en="Chain Link Fencing Poles">चेन लिंक फेंसिंग पोल</h3><p data-hi="खेत और प्लॉट की फेंसिंग के लिए कंक्रीट पोल।" data-en="Concrete posts for fencing farms and plots.">खेत और प्लॉट की फेंसिंग के लिए कंक्रीट पोल।</p><a class="smallbtn order" data-product="Chain Link Fencing Poles" href="#">WhatsApp पूछताछ</a></div></article>
+        <article class="card"><img class="product-photo" src="assets/decorative-concrete-posts.jpg" alt="Decorative concrete posts"><div class="cardbody"><h3 data-hi="डेकोरेटिव कंक्रीट पोल" data-en="Decorative Concrete Posts">डेकोरेटिव कंक्रीट पोल</h3><p data-hi="डिजाइनदार कंक्रीट पोल और बाउंड्री उपयोग के विकल्प।" data-en="Decorative concrete posts and boundary-use options.">डिजाइनदार कंक्रीट पोल और बाउंड्री उपयोग के विकल्प।</p><a class="smallbtn order" data-product="Decorative Concrete Posts" href="#">WhatsApp पूछताछ</a></div></article>
+      </div>
+      <p class="note" data-hi="नोट: यह शुरुआती कैटलॉग है। अंतिम उत्पाद सूची, फोटो, आकार और तकनीकी विवरण आपकी पुष्टि के बाद जोड़े जाएंगे।" data-en="Note: This is an initial catalogue. Final products, photos, sizes and specifications will be added after your confirmation.">नोट: यह शुरुआती कैटलॉग है। अंतिम उत्पाद सूची, फोटो, आकार और तकनीकी विवरण आपकी पुष्टि के बाद जोड़े जाएंगे।</p>
+    </div>
+  </section>
+
+  <section id="dealer">
+    <div class="wrap two">
+      <div><div class="eyebrow" data-hi="हमारे साथ जुड़ें" data-en="Partner with us">हमारे साथ जुड़ें</div><h2 data-hi="UltraTough डीलरशिप / डिस्ट्रीब्यूटरशिप" data-en="UltraTough Dealership / Distributorship">UltraTough डीलरशिप / डिस्ट्रीब्यूटरशिप</h2><p class="lead" data-hi="अपने शहर या क्षेत्र में UltraTough उत्पादों के साथ व्यवसाय शुरू करने में रुचि रखते हैं? आवेदन भेजें। हमारी टीम आपसे संपर्क करेगी।" data-en="Interested in starting a business with UltraTough products in your city or region? Send an enquiry and our team will contact you.">अपने शहर या क्षेत्र में UltraTough उत्पादों के साथ व्यवसाय शुरू करने में रुचि रखते हैं? आवेदन भेजें। हमारी टीम आपसे संपर्क करेगी।</p></div>
+      <div class="offer"><h3 data-hi="डीलरशिप के लिए आवेदन करें" data-en="Apply for Dealership">डीलरशिप के लिए आवेदन करें</h3><p data-hi="अपना नाम, शहर और संपर्क नंबर WhatsApp पर भेजें।" data-en="Send your name, city and contact number on WhatsApp.">अपना नाम, शहर और संपर्क नंबर WhatsApp पर भेजें।</p><a class="btn" style="background:#171717;color:white" id="dealerBtn" href="#" data-hi="आवेदन भेजें" data-en="Send Application">आवेदन भेजें</a></div>
+    </div>
+  </section>
+
+  <section id="offers">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow" data-hi="ऑफर और अपडेट" data-en="Offers & Updates">ऑफर और अपडेट</div><h2 data-hi="नवीनतम ऑफर" data-en="Latest Offers">नवीनतम ऑफर</h2></div>
+      <div class="offer"><div class="eyebrow" style="color:#5d4a00" data-hi="कंपनी अपडेट" data-en="Company Updates">कंपनी अपडेट</div><h3 data-hi="नए ऑफर जल्द यहाँ दिखेंगे" data-en="New offers will appear here">नए ऑफर जल्द यहाँ दिखेंगे</h3><p data-hi="ऑफर, वैधता और नियम कंपनी द्वारा पुष्टि किए जाने के बाद प्रकाशित किए जाएंगे।" data-en="Offers, validity and terms will be published after confirmation by the company.">ऑफर, वैधता और नियम कंपनी द्वारा पुष्टि किए जाने के बाद प्रकाशित किए जाएंगे।</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap"><div class="section-head"><div class="eyebrow" data-hi="ग्राहक सहायता" data-en="Customer Support">ग्राहक सहायता</div><h2 data-hi="हमसे जुड़ना आसान" data-en="Easy to connect">हमसे जुड़ना आसान</h2></div>
+      <div class="steps"><div class="step"><b data-hi="1. उत्पाद चुनें" data-en="1. Choose a product">1. उत्पाद चुनें</b><span data-hi="कैटलॉग में अपनी जरूरत का उत्पाद देखें।" data-en="Find the product you need in the catalogue.">कैटलॉग में अपनी जरूरत का उत्पाद देखें।</span></div><div class="step"><b data-hi="2. WhatsApp पर पूछें" data-en="2. Enquire on WhatsApp">2. WhatsApp पर पूछें</b><span data-hi="मात्रा और लोकेशन के साथ संदेश भेजें।" data-en="Send a message with quantity and location.">मात्रा और लोकेशन के साथ संदेश भेजें।</span></div><div class="step"><b data-hi="3. जानकारी पाएं" data-en="3. Get details">3. जानकारी पाएं</b><span data-hi="टीम कीमत, उपलब्धता और डिलीवरी की जानकारी देगी।" data-en="The team will share pricing, availability and delivery details.">टीम कीमत, उपलब्धता और डिलीवरी की जानकारी देगी।</span></div></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap"><div class="eyebrow" style="color:#f5c400" data-hi="संपर्क करें" data-en="Contact Us">संपर्क करें</div><h2 data-hi="UltraTough से संपर्क करें" data-en="Get in touch with UltraTough">UltraTough से संपर्क करें</h2><p class="lead" data-hi="उत्पाद, डीलरशिप या अन्य जानकारी के लिए हमसे संपर्क करें।" data-en="Contact us for product, dealership or other information.">उत्पाद, डीलरशिप या अन्य जानकारी के लिए हमसे संपर्क करें।</p>
+      <div class="contactgrid"><div class="contactbox"><b data-hi="WhatsApp / फोन" data-en="WhatsApp / Phone">WhatsApp / फोन</b><span data-hi="कंपनी का आधिकारिक नंबर जोड़ना बाकी है" data-en="Official company number to be added">WhatsApp: 6207758737<br>फोन: 9473215243</span></div><div class="contactbox"><b data-hi="वेबसाइट" data-en="Website">वेबसाइट</b><span>ultratough.in</span></div><div class="contactbox"><b data-hi="ईमेल" data-en="Email">ईमेल</b><span data-hi="आधिकारिक ईमेल जोड़ना बाकी है" data-en="Official email to be added">आधिकारिक ईमेल जोड़ना बाकी है</span></div></div>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year"></span> UltraTough. <span data-hi="सर्वाधिकार सुरक्षित।" data-en="All rights reserved.">सर्वाधिकार सुरक्षित।</span></footer>
+
+<script>
+  // IMPORTANT: Replace this with the official WhatsApp number in international format, digits only.
+  const WHATSAPP_NUMBER = "916207758737";
+  let language = "hi";
+  const langBtn = document.getElementById("langBtn");
+  function setLanguage(lang){
+    language = lang;
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-hi][data-en]").forEach(el => {
+      const value = el.dataset[lang];
+      if (value !== undefined) el.innerHTML = value;
+    });
+    langBtn.textContent = lang === "hi" ? "English" : "हिंदी";
+  }
+  langBtn.addEventListener("click", () => setLanguage(language === "hi" ? "en" : "hi"));
+  function openWhatsApp(message){
+    if (WHATSAPP_NUMBER.includes("X")) {
+      alert(language === "hi" ? "WhatsApp ऑर्डर चालू करने के लिए पहले आधिकारिक नंबर सेट करना होगा।" : "Set the official WhatsApp number first to enable orders.");
+      return;
+    }
+    window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank");
+  }
+  document.querySelectorAll(".order").forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    const product = a.dataset.product;
+    openWhatsApp((language === "hi" ? "नमस्ते, मुझे इस उत्पाद की जानकारी/ऑर्डर चाहिए: " : "Hello, I want details/order for: ") + product);
+  }));
+  document.getElementById("dealerBtn").addEventListener("click", e => {
+    e.preventDefault();
+    openWhatsApp(language === "hi" ? "नमस्ते, मैं UltraTough डीलरशिप/डिस्ट्रीब्यूटरशिप के लिए आवेदन करना चाहता/चाहती हूँ। कृपया प्रक्रिया बताएं।" : "Hello, I would like to apply for UltraTough dealership/distributorship. Please share the process.");
+  });
+  document.getElementById("year").textContent = new Date().getFullYear();
+  if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "appId": "in.ultratough.app",
+  "appName": "UltraTough",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
