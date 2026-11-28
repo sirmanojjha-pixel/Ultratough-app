@@ -1,4 +1,13 @@
 
+      - name: Prepare web assets
+        run: |
+          mkdir -p www
+          mkdir -p www/assets
+          cp index.html www/
+          cp manifest.webmanifest sw.js www/
+          cp *.jpg *.jpeg *.png *.webp *.svg www/ 2>/dev/null || true
+          cp *.jpg *.jpeg *.png *.webp *.svg www/assets/ 2>/dev/null || true
+
 name: Build UltraTough Android APK
 
 on:
