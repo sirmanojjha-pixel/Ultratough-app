@@ -1,7 +1,7 @@
 
 name: Build UltraTough Android APK
 
-on:
+'on':
   workflow_dispatch:
 
 jobs:
