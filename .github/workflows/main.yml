@@ -30,9 +30,8 @@ jobs:
         run: |
           mkdir -p www/assets
           cp index.html www/
-          cp manifest.webmanifest sw.js www/
-          cp icon.svg www/
-          cp *.jpg *.jpeg *.png *.webp *.svg www/assets/ 2>/dev/null || true
+          cp manifest.webmanifest sw.js www/ 2>/dev/null || true
+          cp ./*.jpg ./*.jpeg ./*.png ./*.webp ./*.svg www/assets/ 2>/dev/null || true
 
       - name: Create Android project
         run: npx cap add android
